@@ -138,8 +138,6 @@ main .landing-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr
     <a href="#results">Pilot</a>
     <a href="#demo">Demo</a>
     <a href="#contact">Free consultation</a>
-    <a href="https://app.tyetron.co.uk/login">Log in</a>
-    <a class="q-btn q-btn-primary" href="https://app.tyetron.co.uk/signup" style="text-decoration:none">Sign up</a>
   </nav>
 </header>
 
@@ -150,7 +148,7 @@ main .landing-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr
       <h2>Capture more <span>enquiries</span>.</h2>
       <p>Give your business a private AI receptionist for common questions, booking requests and lead capture. Review enquiries in your Tyetron workspace.</p>
       <p class="hero-price">Starter from £99 setup + £49 per month.</p>
-      <div class="cta"><a class="q-btn q-btn-primary" href="#demo">Try the demo</a><a class="q-btn" href="#contact">Book a free consultation</a><a class="q-btn" href="https://app.tyetron.co.uk/signup">Build your own agent</a></div>
+      <div class="cta"><a class="q-btn q-btn-primary" href="#demo">Try the demo</a><a class="q-btn" href="#contact">Book a free consultation</a></div>
       <div class="chips"><span class="q-chip">Booking requests</span><span class="q-chip">Developer helper included</span><span class="q-chip">14-day free pilot</span></div>
     </div>
     <figure class="hero-art">
@@ -307,13 +305,13 @@ main .landing-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr
       <label for="e_msg">What takes up your time?</label><textarea class="q-input" id="e_msg" maxlength="2000"></textarea>
       <div class="hp" aria-hidden="true"><label for="e_web">Website</label><input id="e_web" name="website" tabindex="-1" autocomplete="off"></div>
       <label class="consent"><input type="checkbox" id="e_consent" required> <span id="consentText">I agree that Tyetron Solutions may store the details in this form and contact me about my enquiry. I can ask for my data to be deleted at any time.</span></label>
-      <details class="gdpr"><summary>How we use your data (UK GDPR)</summary>
+      <details class="gdpr" id="privacy-notice"><summary>How we use your data (UK GDPR)</summary>
         <dl id="privacy">
           <dt>Controller</dt><dd>Tyetron Solutions (sole trader, Birmingham, UK)</dd>
           <dt>Contact</dt><dd id="privacyContact"><a href="mailto:hello@tyetron.co.uk">hello@tyetron.co.uk</a></dd>
           <dt>What</dt><dd>Name, business name, business type, phone or email, your message, and any campaign or referral code in the link you used.</dd>
           <dt>Why</dt><dd>To reply to your enquiry and send you a quote. Lawful basis: your consent (UK GDPR Art. 6(1)(a)) and steps prior to a contract (Art. 6(1)(b)).</dd>
-          <dt>Where</dt><dd>The form sends your details to the hosted Tyetron platform so we can reply. If the site cannot reach the platform, your email app opens a pre-filled message instead. For details about hosting and service providers, see our <a href="https://app.tyetron.co.uk/privacy">full privacy notice</a>.</dd>
+          <dt>Where</dt><dd>The form opens a pre-filled message in your own email app. Nothing is sent until you press send there. Your message then goes to our business mailbox, which is hosted by Microsoft 365.</dd>
           <dt>Retention</dt><dd>Enquiries are kept only as long as needed to reply, or sooner on request.</dd>
           <dt>Rights</dt><dd>You can ask to access, correct or delete your data, or withdraw consent, at any time. You can also complain to the ICO (ico.org.uk).</dd>
           <dt>Traffic measurement</dt><dd>Optional traffic measurement counts page views and campaign labels when you allow it. Change your choice using Traffic privacy settings in the footer.</dd><dt>Google Ads cookies</dt><dd>Google Ads measurement is disabled unless configured. If enabled, the Google tag loads only after you opt in. Change your choice using Cookie settings in the footer.</dd>
@@ -341,15 +339,13 @@ main .landing-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr
       · <a href="ai-receptionist-birmingham.html">AI receptionist in Birmingham</a>
       · <a href="https://discord.gg/Ebbwq3B4z" target="_blank" rel="noopener">Game night on Discord</a>
       · <a href="https://github.com/Tyetronsolutions">Tyetron on GitHub</a>
-      · <a href="https://app.tyetron.co.uk/privacy">Privacy</a>
-      · <a href="https://app.tyetron.co.uk/terms">Terms</a>
-      · <a href="https://app.tyetron.co.uk/login?next=/owner">Owner admin</a>
+      · <a href="#privacy-notice">Privacy</a>
       <!-- TO SET: live social profile URLs (X, Instagram, Facebook, LinkedIn, YouTube). Recommended handle in the brand kit is @Tyetronsolutions; not linked here until confirmed. -->
     </p>
   </footer>
 </main>
 <script src="assets/ads.js?v=20261218"></script>
-<script src="assets/site.js?v=20261218"></script>
+<script src="assets/site.js?v=20261227"></script>
 <script src="assets/growth.js" defer></script>
 </body>
 </html>

@@ -14,7 +14,7 @@ Self-contained static copy of the public business site from QYRON Autonomous 1.0
 
 `ENQUIRY_EMAIL` and `PRIVACY_EMAIL` are set to `hello@tyetron.co.uk`.
 
-On GitHub Pages the form POSTs JSON to `https://app.tyetron.co.uk/api/enquiries` with `name`, `email`, `phone`, `business` and `message` (the chosen business type is included at the start of `message`). If the server takes time to respond, so the button stays on “Sending…” and the status line asks the visitor to keep the page open. The wait is capped at 60 seconds. A successful response shows a thank-you and clears the form. If the request fails or times out, the status shows an error and the existing pre-filled email draft opens to `hello@tyetron.co.uk`.
+On GitHub Pages the form opens a pre-filled email draft to `hello@tyetron.co.uk`; the visitor presses send in their own email app. `FORM_ENDPOINT` in `assets/site.js` is empty. If a platform URL is set there, the form POSTs JSON to it first (`name`, `email`, `phone`, `business`, `message`) and uses the email draft if that fails.
 
 Name and business type are required. Email or phone is required: a normal email address, or a phone number of 10 to 15 digits. A hidden website field (`name="website"`) is the spam honeypot; a filled honeypot shows the thank-you and does not send. The consent sentence and the UK GDPR notice are unchanged.
 

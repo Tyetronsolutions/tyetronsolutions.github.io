@@ -1,15 +1,15 @@
 /* QYRON Solutions public site.
    Packages, segments and demo FAQs are baked in from QYRON Autonomous 1.0.1, so the page works with no server and no internet.
-   On GitHub Pages the enquiry form POSTs to FORM_ENDPOINT. If that request fails, it opens a pre-filled email.
+   On GitHub Pages the enquiry form opens a pre-filled email. If FORM_ENDPOINT is set, it POSTs there first.
    When the page is served from the QYRON Pi (same origin as /api/v1/business) enquiries are stored on the Pi first.
 
    ENQUIRY_EMAIL  — business mailbox for the mailto fallback
-   FORM_ENDPOINT  — platform enquiry URL. POSTs JSON {name, email, phone, business, message}.
+   FORM_ENDPOINT  — optional platform enquiry URL. Empty means email only. When set, POSTs JSON {name, email, phone, business, message}.
                     A failed or timed-out request opens the pre-filled email instead.
    PRIVACY_EMAIL  — shown in the UK GDPR notice (can be the same as ENQUIRY_EMAIL)
 */
 const ENQUIRY_EMAIL = "hello@tyetron.co.uk";
-const FORM_ENDPOINT = "https://app.tyetron.co.uk/api/enquiries";
+const FORM_ENDPOINT = "";
 const PRIVACY_EMAIL = "hello@tyetron.co.uk";
 /* Free Render services can take about 30 seconds to wake. Wait past that, then use email. */
 const FORM_TIMEOUT_MS = 60000;
